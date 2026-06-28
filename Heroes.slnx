@@ -7,5 +7,6 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="Heroes.App/Heroes.App.csproj" />
+  <Project Path="Heroes.Config.Test/Heroes.Config.Test.csproj" />
   <Project Path="Heroes.Config/Heroes.Config.csproj" />
 </Solution>

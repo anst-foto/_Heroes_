@@ -1,0 +1,11 @@
+{
+  "WarriorConfiguration": {
+    "Health": 100,
+    "Damage": 10
+  },
+  "MageConfiguration": {
+    "Health": 80,
+    "Damage": 15,
+    "Mana": 100
+  }
+}

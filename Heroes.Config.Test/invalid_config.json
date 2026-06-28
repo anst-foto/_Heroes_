@@ -1,0 +1,5 @@
+{ 
+  "WarriorConfiguration": { 
+    "Health": 100,
+    "Damage": 10
+  }
