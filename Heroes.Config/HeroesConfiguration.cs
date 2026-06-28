@@ -6,7 +6,7 @@ using Heroes.Config.Exceptions;
 
 namespace Heroes.Config;
 
-public class HeroesConfiguration
+public partial class HeroesConfiguration
 {
     public WarriorConfiguration WarriorConfiguration { get; init; }
     public MageConfiguration MageConfiguration{ get ;init; }
