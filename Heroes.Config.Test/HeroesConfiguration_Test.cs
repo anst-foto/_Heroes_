@@ -2,12 +2,20 @@
 
 using Heroes.Config.Exceptions;
 
+using NLog;
+using NLog.Config;
+
 using Xunit;
 
 namespace Heroes.Config.Test;
 
 public class HeroesConfiguration_Test
 {
+    public HeroesConfiguration_Test()
+    {
+        LogManager.Configuration = new XmlLoggingConfiguration("NLog.config");
+    }
+
     [Fact]
     public void GetFromFile_PositiveTest()
     {
