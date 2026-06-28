@@ -1,10 +1,11 @@
 <Solution>
   <Folder Name="/git/">
-    <File Path=".gitattributes"/>
-    <File Path=".gitignore"/>
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
   </Folder>
   <Folder Name="/others/">
-    <File Path=".editorconfig"/>
+    <File Path=".editorconfig" />
   </Folder>
-  <Project Path="Heroes.App/Heroes.App.csproj"/>
+  <Project Path="Heroes.App/Heroes.App.csproj" />
+  <Project Path="Heroes.Config/Heroes.Config.csproj" />
 </Solution>
